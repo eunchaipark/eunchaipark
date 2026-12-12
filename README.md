@@ -20,22 +20,28 @@ IT 기업에서 일하는 개발자입니다.
 ### Path
 
 ```mermaid
-flowchart LR
-    A["가톨릭대학교<br/>컴퓨터정보공학<br/>2019 ~ 2025"] --> B["우리FISA<br/>AI엔지니어링<br/>2024"]
-    B --> C["KOSA<br/>백엔드 개발<br/>2025"]
-    C --> D["KCC정보통신<br/>채용연계형 과정<br/>2025"]
-    D --> E["삼성AXI<br/>AI 심층 솔루션<br/>2026"]
-    E --> F["IT 기업 개발자<br/>2026.07 ~"]
+flowchart TB
+    subgraph R1[" "]
+        direction LR
+        A["가톨릭대학교<br/>컴퓨터정보공학<br/>2019 ~ 2025"] --> B["우리FISA<br/>AI엔지니어링<br/>2024"] --> C["KOSA<br/>백엔드 개발<br/>2025"]
+    end
+    subgraph R2[" "]
+        direction LR
+        D["KCC정보통신<br/>채용연계형 과정<br/>2025"] --> E["삼성AXI<br/>AI 심층 솔루션<br/>2026"] --> F["IT 기업 개발자<br/>2026.07 ~"]
+    end
+    C --> D
+    style R1 fill:none,stroke:none
+    style R2 fill:none,stroke:none
 ```
 
-| 구분 | 내용 | 기간 |
-|---|---|---|
-| 경력 | IT 기업 개발자 | 2026.07 ~ 재직 중 |
-| 교육 | 삼성AXI 심층 솔루션 개발 과정: Spark, LangChain, RAG 등 AI 심화 기술, 멀티 에이전트 구조와 AI 품질 모니터링 구축 | 2026.05 ~ 2026.07 |
-| 교육 | KCC정보통신 채용연계형 교육과정: Spring Boot 기반 숙소 예약 서비스 팀 프로젝트 | 2025 |
-| 교육 | 한국소프트웨어협회(KOSA) 개발 전문가 양성과정: Java, Spring 백엔드, REST API 설계, JWT/OAuth2 인증 | 2025.05 ~ 2025.08 |
-| 교육 | 우리FISA AI엔지니어링: 데이터 분석, 웹 서비스, 빅데이터, 데이터 파이프라인, MLOps | 2024.07 ~ 2024.12 |
-| 학력 | 가톨릭대학교 컴퓨터정보공학과 (빅데이터인문경영 복수전공) | 2019.03 ~ 2025.08 |
+| 기간 | 내용 |
+|---|---|
+| 2026.07 ~ 재직 중 | **IT 기업 개발자** |
+| 2026.05 ~ 2026.07 | **삼성AXI 심층 솔루션 개발 과정**<br>Spark, LangChain, RAG 등 AI 심화 기술, 멀티 에이전트 구조와 AI 품질 모니터링 구축 |
+| 2025 | **KCC정보통신 채용연계형 교육과정**<br>Spring Boot 기반 숙소 예약 서비스 팀 프로젝트 |
+| 2025.05 ~ 2025.08 | **한국소프트웨어협회(KOSA) 개발 전문가 양성과정**<br>Java, Spring 백엔드, REST API 설계, JWT/OAuth2 인증 |
+| 2024.07 ~ 2024.12 | **우리FISA AI엔지니어링**<br>데이터 분석, 웹 서비스, 빅데이터, 데이터 파이프라인, MLOps |
+| 2019.03 ~ 2025.08 | **가톨릭대학교 컴퓨터정보공학과**<br>빅데이터인문경영 복수전공 |
 
 | 자격증 · 수상 | 취득일 |
 |---|---|
@@ -48,15 +54,15 @@ flowchart LR
 
 ### Projects
 
-| 프로젝트 | 소개 | 기간 | 인원 |
-|---|---|---|---|
-| [TheMoon](https://github.com/eunchaipark/TheMoon) | 관심사에 맞는 뉴스만 골라 보고, 궁금한 점은 멀티 에이전트 AI 챗봇에게 바로 묻는 뉴스 큐레이션 서비스 | 2026.05 ~ 2026.07 | 1인 |
-| [PopcornPick](https://github.com/eunchaipark/PopcornPick) | 평소 취향(배치)과 방금 한 행동(스트리밍)을 함께 반영하는 영화 추천 서비스 | 2026.06 ~ 2026.07 | 4명 |
-| [Nunchi](https://github.com/eunchaipark/Nunchi) | 혼자 사는 어르신의 감정을 대화로 살피고 이상 징후를 가족에게 알리는 케어 서비스 | 2026.05 ~ 2026.06 | 1인 |
-| [Study Shelf](https://github.com/eunchaipark/study-shelf) | 노트와 문서를 책처럼 챕터 단위로 넘겨 읽는 개인 서재 앱 (웹, Android) | 2026.07 ~ 진행 중 | 1인 |
-| [travel-shoot](https://github.com/eunchaipark/travel-shoot) | 숙소 검색, 예약, 결제, AI 여행 코스 추천을 제공하는 숙소 예약 서비스 | 2025.09 ~ 2025.11 | 4명 |
-| [Memory Forest](https://github.com/eunchaipark/MemoryForest) | 추억 사진으로 인지 훈련을 하며 치매 예방을 돕는 케어 서비스 (팀장) | 2025.06 ~ 2025.08 | 4명 |
-| [우대리](https://github.com/eunchaipark/AI-Chat-Bot-Proj) | 상품 개발·마케팅 담당 직원이 대시보드와 챗봇으로 데이터를 분석하는 사내 서비스 (최우수상) | 2024.09 ~ 2024.11 | 6명 |
+| 프로젝트 | 소개 | 기간 |
+|---|---|---|
+| [TheMoon](https://github.com/eunchaipark/TheMoon) | 관심사에 맞는 뉴스만 골라 보고, 궁금한 점은 멀티 에이전트 AI 챗봇에게 바로 묻는 뉴스 큐레이션 서비스 | 2026.05 ~ 2026.07<br>1인 |
+| [PopcornPick](https://github.com/eunchaipark/PopcornPick) | 평소 취향(배치)과 방금 한 행동(스트리밍)을 함께 반영하는 영화 추천 서비스 | 2026.06 ~ 2026.07<br>4명 |
+| [Nunchi](https://github.com/eunchaipark/Nunchi) | 혼자 사는 어르신의 감정을 대화로 살피고 이상 징후를 가족에게 알리는 케어 서비스 | 2026.05 ~ 2026.06<br>1인 |
+| [Study Shelf](https://github.com/eunchaipark/study-shelf) | 노트와 문서를 책처럼 챕터 단위로 넘겨 읽는 개인 서재 앱 (웹, Android) | 2026.07 ~ 진행 중<br>1인 |
+| [travel-shoot](https://github.com/eunchaipark/travel-shoot) | 숙소 검색, 예약, 결제, AI 여행 코스 추천을 제공하는 숙소 예약 서비스 | 2025.09 ~ 2025.11<br>4명 |
+| [Memory Forest](https://github.com/eunchaipark/MemoryForest) | 추억 사진으로 인지 훈련을 하며 치매 예방을 돕는 케어 서비스 (팀장) | 2025.06 ~ 2025.08<br>4명 |
+| [우대리](https://github.com/eunchaipark/AI-Chat-Bot-Proj) | 상품 개발·마케팅 담당 직원이 대시보드와 챗봇으로 데이터를 분석하는 사내 서비스 (최우수상) | 2024.09 ~ 2024.11<br>6명 |
 
 ---
 
