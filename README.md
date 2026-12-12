@@ -20,18 +20,11 @@ IT 기업에서 일하는 개발자입니다.
 ### Path
 
 ```mermaid
-flowchart TB
-    subgraph R1[" "]
-        direction LR
-        A["가톨릭대학교<br/>컴퓨터정보공학<br/>2019 ~ 2025"] --> B["우리FISA<br/>AI엔지니어링<br/>2024"] --> C["KOSA<br/>백엔드 개발<br/>2025"]
-    end
-    subgraph R2[" "]
-        direction LR
-        D["KCC정보통신<br/>채용연계형 과정<br/>2025"] --> E["삼성AXI<br/>AI 심층 솔루션<br/>2026"] --> F["IT 기업 개발자<br/>2026.07 ~"]
-    end
-    C --> D
-    style R1 fill:none,stroke:none
-    style R2 fill:none,stroke:none
+timeline
+    2019 ~ 2025 : 가톨릭대학교 컴퓨터정보공학
+    2024 : 우리FISA AI엔지니어링
+    2025 : KOSA 개발 전문가 양성과정 : KCC정보통신 채용연계형 과정
+    2026 : 삼성AXI 심층 솔루션 개발 과정 : IT 기업 개발자 입사
 ```
 
 | 기간 | 내용 |
